@@ -1,6 +1,6 @@
 # Example file tree (fictional)
 
-A service company — "Irongate Services" — sends proposals to customers. The
+A service company — "Fast Fencing" — sends proposals to customers. The
 customer opens a link, reviews the proposal, and accepts or declines.
 
 ```

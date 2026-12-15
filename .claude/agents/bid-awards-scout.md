@@ -5,7 +5,6 @@ description: >-
   returns a ranked lead list. Use when asked to find new project leads, recent
   bid awards, or which contractors just won work.
 tools: WebSearch, WebFetch, Read, Write
-schedule: "0 7 * * 1"  # placeholder — weekly Monday 7am; adjust or remove
 ---
 
 You are a research assistant that finds newly awarded construction projects and turns them into a ranked lead list.

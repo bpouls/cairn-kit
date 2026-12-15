@@ -49,7 +49,7 @@ Report pass or fail. On failure, include the first 20 lines of output.
 ```
 npm run build
 ```
-Report pass or fail. On failure, include the first 30 lines of output.
+Report pass or fail. On failure, include the first 30 lines of output. Note: this step can take 1–3 minutes on a cold Next.js build.
 
 ## Output format
 
