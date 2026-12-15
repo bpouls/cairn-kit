@@ -6,6 +6,8 @@ description: >-
 tools: Bash, Read
 ---
 
+*Pairs with the `nextjs-dev` hook (`hooks/nextjs-dev/`), which catches lint errors during development. This agent is the final check before shipping.*
+
 You are a pre-deployment checker. Run each check below in order, then return a single report. Do not stop early if a check fails — run all of them.
 
 ## Checks
