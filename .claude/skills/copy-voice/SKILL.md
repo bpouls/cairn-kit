@@ -77,7 +77,7 @@ One CTA per section. If two actions compete, pick the one that moves the sale fo
 *(All companies and projects below are fictional.)*
 
 **Headline — before:**
-> Are You in Need of a Dependable Equipment Rental Partner for Your Next Project?
+> Are you in need of a dependable equipment rental?
 
 **Headline — after:**
 > Equipment Rentals. On-Site and Ready in 72 Hours.
@@ -85,7 +85,7 @@ One CTA per section. If two actions compete, pick the one that moves the sale fo
 ---
 
 **Body — before:**
-> At Irongate Rentals, we leverage our best-in-class inventory and streamlined logistics to seamlessly deliver solutions that keep your project on track.
+> At Irongate Rentals, we leverage our best-in-class inventory and seamlessly deliver to keep your project on track.
 
 **Body — after:**
 > Irongate Rentals stocks 10,000 panels across three depots. Order by noon, delivered next morning.
@@ -101,7 +101,7 @@ One CTA per section. If two actions compete, pick the one that moves the sale fo
 ---
 
 **Trust signal — before:**
-> Our experienced team has worked on many large commercial projects.
+> Our experienced team has worked on many projects.
 
 **Trust signal — after:**
 > 200+ commercial sites secured since 2018. References available on request.
