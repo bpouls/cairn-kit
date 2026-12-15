@@ -12,6 +12,7 @@ Skills are slash commands for [Claude Code](https://claude.ai/code) — markdown
 |---|---|---|
 | [`site-conventions`](.claude/skills/site-conventions/SKILL.md) | `/site-conventions` | Tailwind v4 design system for a Next.js marketing site: color tokens, typography patterns, spacing conventions, and copy-pasteable component templates. |
 | [`bid-awards`](.claude/skills/bid-awards/SKILL.md) | `/bid-awards` | Extracts, filters, and formats construction bid award notices into a ranked lead list. Covers field capture, geography/value filters, watchlist logic, and output format. |
+| [`copy-voice`](.claude/skills/copy-voice/SKILL.md) | `/copy-voice` | Editorial rules for B2B contractor and trade-services copy: tone, headline structure, CTA patterns, and before/after rewrites. |
 
 ### Subagents
 
@@ -20,6 +21,7 @@ Subagents run in their own context — they do the legwork and return a clean re
 | Subagent | Description |
 |---|---|
 | [`bid-awards-scout`](.claude/agents/bid-awards-scout.md) | Searches a configured set of public sources for recent construction bid awards, applies the `bid-awards` skill to each one, and returns a ranked table of leads. |
+| [`pre-deploy`](.claude/agents/pre-deploy.md) | Runs a deploy-readiness checklist on a Next.js/Vercel project: debug statements, hardcoded localhost, merge conflict markers, env var coverage, lint, and build. Returns a pass/fail report. |
 
 ## Usage
 
