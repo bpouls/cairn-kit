@@ -1,6 +1,6 @@
 # cairn-kit
 
-Claude Code skills and subagents built by [Brian Pouliot](https://github.com/bpouls) across real production projects.
+Product leader with 15+ years across healthcare and consumer services. I run [Cairn Product Partners](https://cairnproductpartners.com), helping product teams and small businesses integrate AI throughout their workflows — from market research through delivery. These are the Claude Code skills, subagents, and hooks I've built across real projects.
 
 ## What's here
 
@@ -32,25 +32,16 @@ Hook configurations wire up shell commands to Claude Code lifecycle events — n
 |---|---|
 | [`nextjs-dev`](hooks/nextjs-dev/README.md) | Runs ESLint after every file edit so Claude self-corrects in the moment. Pairs with the `pre-deploy` subagent for a full development-to-ship workflow. |
 
-## Usage
+## Installation
 
-### Skills
-Drop a skill directory into your project's `.claude/skills/` folder (or `~/.claude/skills/` for global access), then invoke it with `/skill-name` in a Claude Code session.
-
-### Subagents
-Drop an agent file into `.claude/agents/`. Claude Code will offer it as a subagent. Fill in the `[PLACEHOLDER]` values in the file for your region, sources, and minimum deal size before running.
-
+**Skills** — invoke with `/skill-name` in a Claude Code session:
 ```
-your-project/
-  .claude/
-    skills/
-      bid-awards/
-        SKILL.md
-        references/
-          example-output.md
-    agents/
-      bid-awards-scout.md
+.claude/skills/skill-name/SKILL.md
 ```
 
-**Try it:**
-> Find bid awards from the last 7 days and give me the top leads.
+**Agents** — Claude Code surfaces them as subagents automatically:
+```
+.claude/agents/agent-name.md
+```
+
+**Hooks** — merge the `hooks` block into your project's `.claude/settings.json`. See each hook's README for details.
