@@ -1,6 +1,6 @@
 # cairn-kit
 
-Claude Code skills and tools built by [Brian Pouliot](https://github.com/bpouls) across real production projects.
+Claude Code skills and subagents built by [Brian Pouliot](https://github.com/bpouls) across real production projects.
 
 ## What's here
 
@@ -11,15 +11,35 @@ Skills are slash commands for [Claude Code](https://claude.ai/code) — markdown
 | Skill | Invoked as | Description |
 |---|---|---|
 | [`site-conventions`](.claude/skills/site-conventions/SKILL.md) | `/site-conventions` | Tailwind v4 design system for a Next.js marketing site: color tokens, typography patterns, spacing conventions, and copy-pasteable component templates. |
+| [`bid-awards`](.claude/skills/bid-awards/SKILL.md) | `/bid-awards` | Extracts, filters, and formats construction bid award notices into a ranked lead list. Covers field capture, geography/value filters, watchlist logic, and output format. |
+
+### Subagents
+
+Subagents run in their own context — they do the legwork and return a clean result without filling up your main session.
+
+| Subagent | Description |
+|---|---|
+| [`bid-awards-scout`](.claude/agents/bid-awards-scout.md) | Searches a configured set of public sources for recent construction bid awards, applies the `bid-awards` skill to each one, and returns a ranked table of leads. |
 
 ## Usage
 
+### Skills
 Drop a skill directory into your project's `.claude/skills/` folder (or `~/.claude/skills/` for global access), then invoke it with `/skill-name` in a Claude Code session.
+
+### Subagents
+Drop an agent file into `.claude/agents/`. Claude Code will offer it as a subagent. Fill in the `[PLACEHOLDER]` values in the file for your region, sources, and minimum deal size before running.
 
 ```
 your-project/
   .claude/
     skills/
-      site-conventions/
+      bid-awards/
         SKILL.md
+        references/
+          example-output.md
+    agents/
+      bid-awards-scout.md
 ```
+
+**Try it:**
+> Find bid awards from the last 7 days and give me the top leads.
