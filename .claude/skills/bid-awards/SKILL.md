@@ -34,7 +34,7 @@ Distinguish clearly between: apparent low bid, intent to award, and executed con
 Include an award only if it meets **all** of the following:
 
 - **Geography:** within `[SERVICE_AREA]` (e.g., a defined metro region or set of counties)
-- **Minimum value:** ≥ `[MIN_VALUE]` (e.g., $500,000). Mark anything below as excluded.
+- **Minimum value:** ≥ `[MIN_VALUE]` (e.g., $1,000,000). Mark anything below as excluded.
 - **Named GC:** a specific general contractor is identified, or a credible imminent award is noted
 
 Anything outside the geography filter goes in an "Out of area" note, not the main table.
