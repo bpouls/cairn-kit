@@ -23,6 +23,14 @@ Subagents run in their own context — they do the legwork and return a clean re
 | [`bid-awards-scout`](.claude/agents/bid-awards-scout.md) | Searches a configured set of public sources for recent construction bid awards, applies the `bid-awards` skill to each one, and returns a ranked table of leads. |
 | [`pre-deploy`](.claude/agents/pre-deploy.md) | Runs a deploy-readiness checklist on a Next.js/Vercel project: debug statements, hardcoded localhost, merge conflict markers, env var coverage, lint, and build. Returns a pass/fail report. |
 
+### Hooks
+
+Hook configurations wire up shell commands to Claude Code lifecycle events — no user prompt needed.
+
+| Hook | Description |
+|---|---|
+| [`nextjs-dev`](hooks/nextjs-dev/README.md) | Runs ESLint after every file edit so Claude self-corrects in the moment. Pairs with the `pre-deploy` subagent for a full development-to-ship workflow. |
+
 ## Usage
 
 ### Skills
