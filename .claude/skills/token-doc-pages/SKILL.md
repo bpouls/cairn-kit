@@ -264,7 +264,7 @@ Both are UUIDs; a UUID is unguessable in practice (2^122 possibilities).
 
 ---
 
-## Key rules
+## Things I got wrong the first time
 
 - **Never put `id` in the URL** — always use `token`. Keeps internal IDs out of customer hands and lets you rotate tokens without changing records.
 - **Service role key on doc pages** — the token is the access control; RLS would only add complexity here.

@@ -39,7 +39,7 @@ Check these in order. If a source fails to load, skip it and add it to "Sources 
 **Bid pipeline (forward-looking)**
 - `[BID_PIPELINE_URL]` — e.g., local builders exchange daily summary. Pull upcoming bid dates for target-area projects. This belongs in the "Upcoming bid pipeline" section, not the main table — no GC is named yet.
 
-## Rules
+## Guardrails
 
 - Return only the final result. Do not include search steps, raw page content, or intermediate notes.
 - Never invent values, dates, or contractor names. Use "unknown."

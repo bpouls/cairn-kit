@@ -79,7 +79,7 @@ List any sources that failed to load or returned no results, so the reader knows
 
 See `references/example-output.md` for a filled-in example.
 
-## Rules
+## Ground rules
 
 - Never invent values, dates, or contractor names.
 - Note duplicate awards (same project appearing in two sources) once, with both sources cited.
