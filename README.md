@@ -13,6 +13,7 @@ Skills are slash commands for [Claude Code](https://claude.ai/code) — markdown
 | [`site-conventions`](.claude/skills/site-conventions/SKILL.md) | `/site-conventions` | Tailwind v4 design system for a Next.js marketing site: color tokens, typography patterns, spacing conventions, and copy-pasteable component templates. |
 | [`bid-awards`](.claude/skills/bid-awards/SKILL.md) | `/bid-awards` | Extracts, filters, and formats construction bid award notices into a ranked lead list. Covers field capture, geography/value filters, watchlist logic, and output format. |
 | [`copy-voice`](.claude/skills/copy-voice/SKILL.md) | `/copy-voice` | Editorial rules for B2B contractor and trade-services copy: tone, headline structure, CTA patterns, and before/after rewrites. |
+| [`token-doc-pages`](.claude/skills/token-doc-pages/SKILL.md) | `/token-doc-pages` | Pattern for public, auth-free document pages in Next.js App Router (quotes, proposals, invoices). Covers token lookup, respond endpoint with state guard, dynamic OG image, and print layout. |
 
 ### Subagents
 
